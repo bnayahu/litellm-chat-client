@@ -168,8 +168,6 @@ chat-client/
 ├── .env.example           # Example environment file
 ├── .gitignore             # Git ignore rules
 ├── logs/                  # Chat history logs (auto-created)
-├── DESIGN.md              # Design documentation
-├── IMPLEMENTATION_PLAN.md # Implementation details
 └── README.md              # This file
 ```
 
